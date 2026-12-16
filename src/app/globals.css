@@ -1,0 +1,190 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  /* Core design tokens (docs/DESIGN.md) */
+  --bg: #fafafa;
+  --surface: #ffffff;
+  --surface-subtle: #f4f4f5;
+  --border: #e4e4e7;
+  --border-strong: #d4d4d8;
+
+  --text-primary: #171717;
+  --text-secondary: #404040;
+  --text-muted: #595959;
+
+  /* Single restrained accent */
+  --accent: #005fcc;
+  --accent-hover: #004ca3;
+  --accent-soft: #eef5ff;
+  --accent-foreground: #ffffff;
+
+  /* High-contrast neutral primary & semantic states */
+  --primary: #171717;
+  --primary-foreground: #ffffff;
+  --destructive: #c81e1e;
+  --destructive-foreground: #ffffff;
+
+  /* Elevation & radii */
+  --shadow-card: 0 1px 1px rgb(0 0 0 / 0.03), 0 2px 4px rgb(0 0 0 / 0.03);
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+
+  /* shadcn/ui semantic aliases */
+  --background: var(--bg);
+  --foreground: var(--text-primary);
+  --card: var(--surface);
+  --card-foreground: var(--text-primary);
+  --popover: var(--surface);
+  --popover-foreground: var(--text-primary);
+  --secondary: var(--surface-subtle);
+  --secondary-foreground: var(--text-primary);
+  --muted: var(--surface-subtle);
+  --muted-foreground: var(--text-muted);
+  --input: var(--border);
+  --ring: var(--accent);
+}
+
+.dark {
+  --bg: #09090b;
+  --surface: #111114;
+  --surface-subtle: #18181b;
+  --border: #27272a;
+  --border-strong: #3f3f46;
+
+  --text-primary: #fafafa;
+  --text-secondary: #c4c4cc;
+  --text-muted: #a1a1aa;
+
+  --accent: #60a5fa;
+  --accent-hover: #93c5fd;
+  --accent-soft: #172554;
+  --accent-foreground: #09090b;
+
+  --primary: #fafafa;
+  --primary-foreground: #09090b;
+  --destructive: #f87171;
+  --destructive-foreground: #09090b;
+
+  --shadow-card: 0 1px 1px rgb(0 0 0 / 0.25);
+
+  --background: var(--bg);
+  --foreground: var(--text-primary);
+  --card: var(--surface);
+  --card-foreground: var(--text-primary);
+  --popover: var(--surface);
+  --popover-foreground: var(--text-primary);
+  --secondary: var(--surface-subtle);
+  --secondary-foreground: var(--text-primary);
+  --muted: var(--surface-subtle);
+  --muted-foreground: var(--text-muted);
+  --input: var(--border);
+  --ring: var(--accent);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-subtle: var(--surface-subtle);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+
+  --font-sans:
+    var(--font-geist-sans), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    color-scheme: light dark;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* ─── Motion System (data-reveal) Progressive Enhancement ─── */
+/* Without JS (or before reveal-ready is added), all elements are 100% visible by default */
+[data-reveal] {
+  opacity: 1;
+  transform: none;
+}
+
+/* When JS runs, reveal-ready is applied to <html>, setting pre-reveal initial states */
+html.reveal-ready [data-reveal]:not([data-revealed="true"]) {
+  opacity: 0;
+}
+
+html.reveal-ready [data-reveal="fade-up"]:not([data-revealed="true"]) {
+  transform: translateY(18px);
+}
+
+html.reveal-ready [data-reveal="slide-left"]:not([data-revealed="true"]) {
+  transform: translateX(-24px);
+}
+
+html.reveal-ready [data-reveal="slide-right"]:not([data-revealed="true"]) {
+  transform: translateX(24px);
+}
+
+html.reveal-ready [data-reveal="zoom-in"]:not([data-revealed="true"]) {
+  transform: scale(0.94);
+}
+
+/* Reduced motion disables all pre-reveal offsets and guarantees full visibility */
+@media (prefers-reduced-motion: reduce) {
+  html.reveal-ready [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

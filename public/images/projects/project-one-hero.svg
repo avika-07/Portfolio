@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <rect width="1200" height="675" fill="#F4F4F5" />
+  <path d="M0 135H1200M0 270H1200M0 405H1200M0 540H1200" stroke="#E4E4E7" />
+  <path d="M240 0V675M480 0V675M720 0V675M960 0V675" stroke="#E4E4E7" />
+  <rect x="420" y="210" width="360" height="255" rx="8" fill="#FFFFFF" stroke="#D4D4D8" />
+  <circle cx="468" cy="252" r="6" fill="#005FCC" />
+  <rect x="490" y="246" width="140" height="12" rx="3" fill="#E4E4E7" />
+  <path d="M460 410L530 350L600 375L675 305L740 325" stroke="#005FCC" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <text
+    x="600"
+    y="525"
+    text-anchor="middle"
+    fill="#595959"
+    font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+    font-size="16"
+    letter-spacing="1.6"
+  >
+    [PLACEHOLDER: PROJECT 01 PREVIEW]
+  </text>
+</svg>
