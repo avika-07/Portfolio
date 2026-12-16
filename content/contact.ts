@@ -6,26 +6,26 @@ export const contactData: ContactData = {
   heading: "Let's connect and discuss technical opportunities.",
   description:
     "[PLACEHOLDER: I am actively seeking student internship roles, research projects, and collaborative engineering opportunities in AI/ML and software systems.]",
-  email: "[PLACEHOLDER: candidate.email@example.com]",
+  email: "pandeyavika.knp19@gmail.com",
   availabilityNote:
     "[PLACEHOLDER: Typically responds within 24–48 hours for academic and engineering inquiries.]",
   socials: [
     {
       platform: "GitHub",
-      label: "github.com/[PLACEHOLDER: username]",
-      url: "https://github.com/[PLACEHOLDER: username]",
+      label: "github.com/avika-07",
+      url: "https://github.com/avika-07",
       icon: "github",
     },
     {
       platform: "LinkedIn",
-      label: "linkedin.com/in/[PLACEHOLDER: username]",
-      url: "https://linkedin.com/in/[PLACEHOLDER: username]",
+      label: "linkedin.com/in/avika-pandey",
+      url: "https://www.linkedin.com/in/avika-pandey/",
       icon: "linkedin",
     },
     {
       platform: "Email",
-      label: "[PLACEHOLDER: candidate.email@example.com]",
-      url: "mailto:[PLACEHOLDER: candidate.email@example.com]",
+      label: "pandeyavika.knp19@gmail.com",
+      url: "mailto:pandeyavika.knp19@gmail.com",
       icon: "mail",
     },
   ],

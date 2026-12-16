@@ -1,7 +1,7 @@
 import type { ProfileData } from "@/types/content";
 
 export const profileData: ProfileData = {
-  name: "[PLACEHOLDER: Candidate Full Name]",
+  name: "Avika Pandey",
   headline: "[PLACEHOLDER: BCA Student & Aspiring AI/ML Engineer]",
   positioning:
     "[PLACEHOLDER: Building robust computational foundations at the intersection of machine learning systems and modern software engineering.]",
@@ -11,9 +11,9 @@ export const profileData: ProfileData = {
   ],
   photo: {
     src: "/images/profile-placeholder.svg",
-    alt: "[PLACEHOLDER: Portrait of Candidate Name]",
+    alt: "Portrait of Avika Pandey",
   },
-  location: "[PLACEHOLDER: City, Country]",
+  location: "Kanpur, India",
   resumePath: "/documents/resume-placeholder.pdf",
   statusIndicator: {
     active: true,

@@ -2,13 +2,13 @@ import type { SiteConfig } from "@/types/content";
 
 export const siteConfig: SiteConfig = {
   meta: {
-    title: "[PLACEHOLDER: Candidate Name] — Portfolio",
-    titleTemplate: "%s | [PLACEHOLDER: Candidate Name]",
+    title: "Avika Pandey — Portfolio",
+    titleTemplate: "%s | Avika Pandey",
     description:
       "[PLACEHOLDER: Professional summary focused on AI/ML foundations, software development, and technical problem-solving.]",
     siteUrl: "https://[PLACEHOLDER: your-domain.com]",
     locale: "en_US",
-    author: "[PLACEHOLDER: Candidate Name]",
+    author: "Avika Pandey",
   },
   accent: {
     name: "precision-blue",

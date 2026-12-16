@@ -9,7 +9,7 @@ export const educationData: EducationData = {
       degree: "Bachelor of Computer Applications (BCA)",
       field: "Computer Science & Information Technology",
       institution: "[PLACEHOLDER: University / College Name]",
-      location: "[PLACEHOLDER: City, Country]",
+      location: "Kanpur, India",
       period: {
         start: "2025",
         end: "2028 (Expected)",
